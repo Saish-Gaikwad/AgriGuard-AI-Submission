@@ -1,0 +1,48 @@
+{
+  "model_name": "AgriGuard Multi-Crop MobileNetV2",
+  "backbone": "MobileNetV2 (ImageNet pretrained, include_top=False)",
+  "keras_version": "3.15.1",
+  "keras_backend": "torch",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": "keras.applications.mobilenet_v2.preprocess_input ([-1, 1] scaling)",
+  "classes": [
+    "Corn Common Rust",
+    "Corn Healthy",
+    "Corn Northern Leaf Blight",
+    "Pepper Bell Bacterial Spot",
+    "Pepper Bell Healthy",
+    "Potato Early Blight",
+    "Potato Healthy",
+    "Potato Late Blight",
+    "Tomato Early Blight",
+    "Tomato Healthy",
+    "Tomato Late Blight"
+  ],
+  "class_to_index": {
+    "Corn Common Rust": 0,
+    "Corn Healthy": 1,
+    "Corn Northern Leaf Blight": 2,
+    "Pepper Bell Bacterial Spot": 3,
+    "Pepper Bell Healthy": 4,
+    "Potato Early Blight": 5,
+    "Potato Healthy": 6,
+    "Potato Late Blight": 7,
+    "Tomato Early Blight": 8,
+    "Tomato Healthy": 9,
+    "Tomato Late Blight": 10
+  },
+  "dropout_rate": 0.3,
+  "head_learning_rate": 0.001,
+  "finetune_learning_rate": 5e-05,
+  "finetune_unfrozen_upper_layers": 25,
+  "total_parameters": 2272075,
+  "trainable_parameters_stage2": 1362571,
+  "saved_model_path": "models\\saved\\agriguard_mobilenetv2.keras",
+  "trained_at": "2026-12-05T07:59:27.195655+00:00",
+  "random_seed": 42,
+  "resumed_from_checkpoint": false
+}
