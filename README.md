@@ -5,17 +5,6 @@
   <strong>An AI-powered agricultural decision-support prototype combining computer vision, climate forecasting, environmental risk analysis, and farmer advisories.</strong>
 </p>
 
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-  ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit)
-  ![Deep Learning](https://img.shields.io/badge/AI-Deep%20Learning-purple)
-  ![MobileNetV2](https://img.shields.io/badge/Model-MobileNetV2-green)
-  ![LSTM](https://img.shields.io/badge/Forecasting-LSTM-orange)
-  ![Status](https://img.shields.io/badge/Status-Research%20Prototype-blue)
-</p>
-
----
-
 ## 📌 Overview
 
 **AgriGuard AI** is a research-oriented agricultural decision-support system designed to help users understand potential crop diseases and climate-related agricultural risks.
