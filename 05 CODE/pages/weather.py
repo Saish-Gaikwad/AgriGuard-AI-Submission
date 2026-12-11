@@ -41,7 +41,7 @@ def render_weather_page(location: dict[str, Any], weather: dict[str, Any]) -> No
 
         with s1:
             q = st.text_input("Search City / Town", placeholder="e.g., Nashik, Bengaluru, Salinas...")
-            if st.button("🔎 Search Location", use_container_width=False):
+            if st.button("🔎 Search Location", width="content"):
                 st.session_state["geo_search_result"] = search_locations(q)
 
             geo_res = st.session_state.get("geo_search_result")
@@ -59,7 +59,7 @@ def render_weather_page(location: dict[str, Any], weather: dict[str, Any]) -> No
         with s2:
             preset_labels = [f"{p['name']}, {p['admin1']}" for p in PRESET_LOCATIONS]
             chosen_preset = st.selectbox("Quick Tomato-Belt Presets", preset_labels)
-            if st.button("Use Preset Location", use_container_width=True):
+            if st.button("Use Preset Location", width="stretch"):
                 idx = preset_labels.index(chosen_preset)
                 st.session_state["selected_location"] = PRESET_LOCATIONS[idx]
                 st.session_state["force_api_refresh"] = True
@@ -141,11 +141,11 @@ def render_weather_page(location: dict[str, Any], weather: dict[str, Any]) -> No
     daily = weather["daily"]
     c_a, c_b = st.columns(2)
     with c_a:
-        st.plotly_chart(plot_temperature_trend(daily), use_container_width=True)
+        st.plotly_chart(plot_temperature_trend(daily), width="stretch")
     with c_b:
-        st.plotly_chart(plot_humidity_dew_trend(daily), use_container_width=True)
+        st.plotly_chart(plot_humidity_dew_trend(daily), width="stretch")
 
-    st.plotly_chart(plot_rainfall_chart(daily), use_container_width=True)
+    st.plotly_chart(plot_rainfall_chart(daily), width="stretch")
 
     # Complete 7-Day Table including modelled Open-Meteo surface soil outputs
     st.markdown('<div class="ag-section-title">7-Day Modelled Daily Forecast &amp; Grid Surface Variables</div>', unsafe_allow_html=True)
@@ -167,4 +167,4 @@ def render_weather_page(location: dict[str, Any], weather: dict[str, Any]) -> No
             for d in daily
         ]
     )
-    st.dataframe(df_w, use_container_width=True, hide_index=True)
+    st.dataframe(df_w, width="stretch", hide_index=True)

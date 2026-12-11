@@ -111,7 +111,7 @@ def render_model_performance_page() -> None:
             )
 
         if hist_res:
-            st.plotly_chart(plot_training_curves_plotly(hist_res), use_container_width=True)
+            st.plotly_chart(plot_training_curves_plotly(hist_res), width="stretch")
 
         cm1, cm2 = st.columns([1.35, 1.0])
         with cm1:
@@ -121,7 +121,7 @@ def render_model_performance_page() -> None:
                     f"PlantVillage Held-Out Test Confusion Matrix ({len(classes)} Classes)",
                     labels=classes,
                 ),
-                use_container_width=True,
+                width="stretch",
             )
         with cm2:
             if pd_eval:
@@ -133,7 +133,7 @@ def render_model_performance_page() -> None:
                             "PlantDoc Tomato Field Eval (Binary Subset)",
                             labels=["Tomato Healthy", "Tomato Early Blight"],
                         ),
-                        use_container_width=True,
+                        width="stretch",
                     )
                 else:
                     st.plotly_chart(
@@ -142,7 +142,7 @@ def render_model_performance_page() -> None:
                             "PlantDoc Zero-Shot Prediction Distribution",
                             labels=classes,
                         ),
-                        use_container_width=True,
+                        width="stretch",
                     )
 
         st.markdown('<div class="ag-section-title">Per-Class Classification Report (PlantVillage Held-Out Test)</div>', unsafe_allow_html=True)
@@ -158,7 +158,7 @@ def render_model_performance_page() -> None:
             for key in list(classes) + ["macro avg", "weighted avg"]
             if key in rep
         ]
-        st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+        st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
 
         a1, a2 = st.columns(2)
         with a1:
@@ -238,7 +238,7 @@ def render_model_performance_page() -> None:
             )
 
         if lstm_eval.get("training_history"):
-            st.plotly_chart(plot_lstm_training_curves_plotly(lstm_eval["training_history"]), use_container_width=True)
+            st.plotly_chart(plot_lstm_training_curves_plotly(lstm_eval["training_history"]), width="stretch")
 
         with st.container(border=True):
             st.markdown("**Climate LSTM Architecture & Leakage-Free Temporal Design**")

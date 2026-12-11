@@ -105,7 +105,7 @@ def render_climate_page(
         )
         st.plotly_chart(
             plot_enso_history_chart(climate.get("roni_series", []), climate.get("oni_series", [])),
-            use_container_width=True,
+            width="stretch",
         )
 
         context = get_enso_regional_context(phase, country=location.get("country", ""))
@@ -142,7 +142,7 @@ def render_climate_page(
         )
         st.plotly_chart(
             plot_lstm_forecast_comparison(l_days, weather.get("daily")),
-            use_container_width=True,
+            width="stretch",
         )
         df_lstm = pd.DataFrame(
             [
@@ -157,7 +157,7 @@ def render_climate_page(
                 for d in l_days
             ]
         )
-        st.dataframe(df_lstm, use_container_width=True, hide_index=True)
+        st.dataframe(df_lstm, width="stretch", hide_index=True)
     else:
         render_callout(
             "Climate LSTM Forecast Unavailable",
@@ -182,9 +182,9 @@ def render_climate_page(
                     for k, v in tm.items()
                 ]
                 if rows:
-                    st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+                    st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
                 if lstm_eval.get("training_history"):
-                    st.plotly_chart(plot_lstm_training_curves_plotly(lstm_eval["training_history"]), use_container_width=True)
+                    st.plotly_chart(plot_lstm_training_curves_plotly(lstm_eval["training_history"]), width="stretch")
         except (OSError, json.JSONDecodeError):
             pass
 
@@ -234,7 +234,7 @@ def render_climate_page(
         )
 
         with st.expander("View Year-by-Year Recent Historical Comparison Window (Open-Meteo Archive)"):
-            st.dataframe(pd.DataFrame(baseline["yearly_records"]), use_container_width=True, hide_index=True)
+            st.dataframe(pd.DataFrame(baseline["yearly_records"]), width="stretch", hide_index=True)
     else:
         render_callout(
             "Historical Local Baseline Unavailable",

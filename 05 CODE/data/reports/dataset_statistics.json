@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-11T12:46:45.767196+00:00",
+  "random_seed": 42,
+  "classes": [
+    "Corn Common Rust",
+    "Corn Healthy",
+    "Corn Northern Leaf Blight",
+    "Pepper Bell Bacterial Spot",
+    "Pepper Bell Healthy",
+    "Potato Early Blight",
+    "Potato Healthy",
+    "Potato Late Blight",
+    "Tomato Early Blight",
+    "Tomato Healthy",
+    "Tomato Late Blight"
+  ],
+  "plantvillage": {
+    "source_name": "PlantVillage (Multi-Crop Subset)",
+    "repository": "https://github.com/spMohanty/PlantVillage-Dataset",
+    "license": "CC-BY-SA-3.0 (via Hugging Face dataset card metadata)",
+    "classes": [
+      "Corn Common Rust",
+      "Corn Healthy",
+      "Corn Northern Leaf Blight",
+      "Pepper Bell Bacterial Spot",
+      "Pepper Bell Healthy",
+      "Potato Early Blight",
+      "Potato Healthy",
+      "Potato Late Blight",
+      "Tomato Early Blight",
+      "Tomato Healthy",
+      "Tomato Late Blight"
+    ],
+    "raw_counts": {
+      "Corn Common Rust": 1192,
+      "Corn Healthy": 1162,
+      "Corn Northern Leaf Blight": 985,
+      "Pepper Bell Bacterial Spot": 997,
+      "Pepper Bell Healthy": 1478,
+      "Potato Early Blight": 1000,
+      "Potato Healthy": 152,
+      "Potato Late Blight": 1000,
+      "Tomato Early Blight": 1000,
+      "Tomato Healthy": 1591,
+      "Tomato Late Blight": 1909
+    },
+    "raw_total": 12466,
+    "corrupted_removed_count": 0,
+    "corrupted_files": [],
+    "exact_duplicates_removed_count": 1,
+    "duplicate_files": [
+      {
+        "path": "D:\\PBL_GRP 18\\05 CODE\\data\\raw\\PlantVillage\\raw\\color\\Tomato___healthy\\34c81c57-e1fa-49dd-a49d-34fe8b2385fe___GH_HL Leaf 466.1.JPG",
+        "duplicate_of": "D:\\PBL_GRP 18\\05 CODE\\data\\raw\\PlantVillage\\raw\\color\\Tomato___healthy\\068e324c-faf6-40d6-8f83-578907f1cac5___GH_HL Leaf 466.1.JPG",
+        "label": "Tomato Healthy"
+      }
+    ],
+    "valid_unique_total": 3651,
+    "unique_leaf_groups_total": 2603,
+    "images_matched_to_leaf_map": 2201,
+    "original_resolutions": {
+      "256x256": 3651
+    },
+    "target_image_size": [
+      224,
+      224
+    ],
+    "split_method": "Leaf-grouped stratified split (seed=42) preventing same-leaf leakage across splits",
+    "splits": {
+      "train": {
+        "total": 2545,
+        "Corn Common Rust": 244,
+        "Corn Healthy": 244,
+        "Corn Northern Leaf Blight": 244,
+        "Pepper Bell Bacterial Spot": 244,
+        "Pepper Bell Healthy": 244,
+        "Potato Early Blight": 244,
+        "Potato Healthy": 106,
+        "Potato Late Blight": 244,
+        "Tomato Early Blight": 244,
+        "Tomato Healthy": 243,
+        "Tomato Late Blight": 244
+      },
+      "val": {
+        "total": 553,
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 53,
+        "Pepper Bell Bacterial Spot": 53,
+        "Pepper Bell Healthy": 53,
+        "Potato Early Blight": 53,
+        "Potato Healthy": 23,
+        "Potato Late Blight": 53,
+        "Tomato Early Blight": 53,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 53
+      },
+      "test": {
+        "total": 553,
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 53,
+        "Pepper Bell Bacterial Spot": 53,
+        "Pepper Bell Healthy": 53,
+        "Potato Early Blight": 53,
+        "Potato Healthy": 23,
+        "Potato Late Blight": 53,
+        "Tomato Early Blight": 53,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 53
+      }
+    },
+    "leakage_verified_zero_overlap": true
+  },
+  "plantdoc": {
+    "source_name": "PlantDoc (Cropped Classification Subset)",
+    "repository": "https://github.com/pratikkayal/PlantDoc-Dataset",
+    "license": "CC-BY-4.0 (Attribution 4.0 International)",
+    "used_for_training": false,
+    "role": "External field-background domain-shift evaluation dataset only",
+    "raw_counts": {},
+    "raw_total": 0,
+    "corrupted_removed_count": 0,
+    "corrupted_files": [],
+    "internal_duplicates_removed": 0,
+    "overlap_with_plantvillage_hashes": 0,
+    "valid_eval_counts": {},
+    "valid_eval_total": 0
+  }
+}

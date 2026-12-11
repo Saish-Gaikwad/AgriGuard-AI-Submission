@@ -1,7 +1,7 @@
 {
   "model_name": "AgriGuard Multi-Crop MobileNetV2",
   "backbone": "MobileNetV2 (ImageNet pretrained, include_top=False)",
-  "keras_version": "3.15.1",
+  "keras_version": "3.16.0",
   "keras_backend": "torch",
   "input_shape": [
     224,
@@ -42,7 +42,7 @@
   "total_parameters": 2272075,
   "trainable_parameters_stage2": 1362571,
   "saved_model_path": "models\\saved\\agriguard_mobilenetv2.keras",
-  "trained_at": "2026-12-05T07:59:27.195655+00:00",
+  "trained_at": "2026-12-11T13:09:20.394638+00:00",
   "random_seed": 42,
   "resumed_from_checkpoint": false
 }

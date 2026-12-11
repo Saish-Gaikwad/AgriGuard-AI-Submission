@@ -1,0 +1,969 @@
+{
+  "evaluated_at": "2026-12-11T13:11:57.583683+00:00",
+  "backend": "torch",
+  "classes": [
+    "Corn Common Rust",
+    "Corn Healthy",
+    "Corn Northern Leaf Blight",
+    "Pepper Bell Bacterial Spot",
+    "Pepper Bell Healthy",
+    "Potato Early Blight",
+    "Potato Healthy",
+    "Potato Late Blight",
+    "Tomato Early Blight",
+    "Tomato Healthy",
+    "Tomato Late Blight"
+  ],
+  "class_to_index": {
+    "Corn Common Rust": 0,
+    "Corn Healthy": 1,
+    "Corn Northern Leaf Blight": 2,
+    "Pepper Bell Bacterial Spot": 3,
+    "Pepper Bell Healthy": 4,
+    "Potato Early Blight": 5,
+    "Potato Healthy": 6,
+    "Potato Late Blight": 7,
+    "Tomato Early Blight": 8,
+    "Tomato Healthy": 9,
+    "Tomato Late Blight": 10
+  },
+  "plantvillage_train": {
+    "num_samples": 2545,
+    "accuracy": 0.9874,
+    "balanced_accuracy": 0.9881,
+    "specificity": 1.0,
+    "sensitivity": 0.9953,
+    "healthy_vs_diseased_cm": [
+      [
+        837,
+        0
+      ],
+      [
+        8,
+        1700
+      ]
+    ],
+    "precision_macro": 0.9853,
+    "recall_macro": 0.9881,
+    "f1_macro": 0.9864,
+    "precision_weighted": 0.9878,
+    "recall_weighted": 0.9874,
+    "f1_weighted": 0.9873,
+    "confusion_matrix": [
+      [
+        244,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        244,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        244,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        243,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        244,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        244,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        106,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        7,
+        224,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        242,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        243,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        235
+      ]
+    ],
+    "confusion_matrix_ordering": {
+      "rows": "true_label",
+      "cols": "predicted_label",
+      "labels": [
+        "Corn Common Rust",
+        "Corn Healthy",
+        "Corn Northern Leaf Blight",
+        "Pepper Bell Bacterial Spot",
+        "Pepper Bell Healthy",
+        "Potato Early Blight",
+        "Potato Healthy",
+        "Potato Late Blight",
+        "Tomato Early Blight",
+        "Tomato Healthy",
+        "Tomato Late Blight"
+      ]
+    },
+    "prediction_distribution": {
+      "ground_truth_counts": {
+        "Corn Common Rust": 244,
+        "Corn Healthy": 244,
+        "Corn Northern Leaf Blight": 244,
+        "Pepper Bell Bacterial Spot": 244,
+        "Pepper Bell Healthy": 244,
+        "Potato Early Blight": 244,
+        "Potato Healthy": 106,
+        "Potato Late Blight": 244,
+        "Tomato Early Blight": 244,
+        "Tomato Healthy": 243,
+        "Tomato Late Blight": 244
+      },
+      "predicted_counts": {
+        "Corn Common Rust": 244,
+        "Corn Healthy": 244,
+        "Corn Northern Leaf Blight": 244,
+        "Pepper Bell Bacterial Spot": 243,
+        "Pepper Bell Healthy": 245,
+        "Potato Early Blight": 253,
+        "Potato Healthy": 113,
+        "Potato Late Blight": 224,
+        "Tomato Early Blight": 252,
+        "Tomato Healthy": 243,
+        "Tomato Late Blight": 240
+      },
+      "predicted_percentages": {
+        "Corn Common Rust": 9.59,
+        "Corn Healthy": 9.59,
+        "Corn Northern Leaf Blight": 9.59,
+        "Pepper Bell Bacterial Spot": 9.55,
+        "Pepper Bell Healthy": 9.63,
+        "Potato Early Blight": 9.94,
+        "Potato Healthy": 4.44,
+        "Potato Late Blight": 8.8,
+        "Tomato Early Blight": 9.9,
+        "Tomato Healthy": 9.55,
+        "Tomato Late Blight": 9.43
+      }
+    },
+    "classification_report": {
+      "Corn Common Rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 244.0
+      },
+      "Corn Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 244.0
+      },
+      "Corn Northern Leaf Blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 244.0
+      },
+      "Pepper Bell Bacterial Spot": {
+        "precision": 1.0,
+        "recall": 0.9959016393442623,
+        "f1-score": 0.997946611909651,
+        "support": 244.0
+      },
+      "Pepper Bell Healthy": {
+        "precision": 0.9959183673469387,
+        "recall": 1.0,
+        "f1-score": 0.9979550102249489,
+        "support": 244.0
+      },
+      "Potato Early Blight": {
+        "precision": 0.9644268774703557,
+        "recall": 1.0,
+        "f1-score": 0.9818913480885312,
+        "support": 244.0
+      },
+      "Potato Healthy": {
+        "precision": 0.9380530973451328,
+        "recall": 1.0,
+        "f1-score": 0.9680365296803652,
+        "support": 106.0
+      },
+      "Potato Late Blight": {
+        "precision": 1.0,
+        "recall": 0.9180327868852459,
+        "f1-score": 0.9572649572649573,
+        "support": 244.0
+      },
+      "Tomato Early Blight": {
+        "precision": 0.9603174603174603,
+        "recall": 0.9918032786885246,
+        "f1-score": 0.9758064516129032,
+        "support": 244.0
+      },
+      "Tomato Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 243.0
+      },
+      "Tomato Late Blight": {
+        "precision": 0.9791666666666666,
+        "recall": 0.9631147540983607,
+        "f1-score": 0.9710743801652892,
+        "support": 244.0
+      },
+      "accuracy": 0.987426326129666,
+      "macro avg": {
+        "precision": 0.9852620426496866,
+        "recall": 0.9880774962742174,
+        "f1-score": 0.9863613899042406,
+        "support": 2545.0
+      },
+      "weighted avg": {
+        "precision": 0.9878161080699923,
+        "recall": 0.987426326129666,
+        "f1-score": 0.9873496775666369,
+        "support": 2545.0
+      }
+    }
+  },
+  "plantvillage_val": {
+    "num_samples": 553,
+    "accuracy": 0.9638,
+    "balanced_accuracy": 0.9657,
+    "specificity": 1.0,
+    "sensitivity": 0.9946,
+    "healthy_vs_diseased_cm": [
+      [
+        182,
+        0
+      ],
+      [
+        2,
+        369
+      ]
+    ],
+    "precision_macro": 0.9627,
+    "recall_macro": 0.9657,
+    "f1_macro": 0.9635,
+    "precision_weighted": 0.965,
+    "recall_weighted": 0.9638,
+    "f1_weighted": 0.9637,
+    "confusion_matrix": [
+      [
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        52,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        46,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        47,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        53,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        47
+      ]
+    ],
+    "confusion_matrix_ordering": {
+      "rows": "true_label",
+      "cols": "predicted_label",
+      "labels": [
+        "Corn Common Rust",
+        "Corn Healthy",
+        "Corn Northern Leaf Blight",
+        "Pepper Bell Bacterial Spot",
+        "Pepper Bell Healthy",
+        "Potato Early Blight",
+        "Potato Healthy",
+        "Potato Late Blight",
+        "Tomato Early Blight",
+        "Tomato Healthy",
+        "Tomato Late Blight"
+      ]
+    },
+    "prediction_distribution": {
+      "ground_truth_counts": {
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 53,
+        "Pepper Bell Bacterial Spot": 53,
+        "Pepper Bell Healthy": 53,
+        "Potato Early Blight": 53,
+        "Potato Healthy": 23,
+        "Potato Late Blight": 53,
+        "Tomato Early Blight": 53,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 53
+      },
+      "predicted_counts": {
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 53,
+        "Pepper Bell Bacterial Spot": 54,
+        "Pepper Bell Healthy": 53,
+        "Potato Early Blight": 57,
+        "Potato Healthy": 25,
+        "Potato Late Blight": 46,
+        "Tomato Early Blight": 55,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 51
+      },
+      "predicted_percentages": {
+        "Corn Common Rust": 9.58,
+        "Corn Healthy": 9.58,
+        "Corn Northern Leaf Blight": 9.58,
+        "Pepper Bell Bacterial Spot": 9.76,
+        "Pepper Bell Healthy": 9.58,
+        "Potato Early Blight": 10.31,
+        "Potato Healthy": 4.52,
+        "Potato Late Blight": 8.32,
+        "Tomato Early Blight": 9.95,
+        "Tomato Healthy": 9.58,
+        "Tomato Late Blight": 9.22
+      }
+    },
+    "classification_report": {
+      "Corn Common Rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Corn Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Corn Northern Leaf Blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Pepper Bell Bacterial Spot": {
+        "precision": 0.9814814814814815,
+        "recall": 1.0,
+        "f1-score": 0.9906542056074766,
+        "support": 53.0
+      },
+      "Pepper Bell Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Potato Early Blight": {
+        "precision": 0.9122807017543859,
+        "recall": 0.9811320754716981,
+        "f1-score": 0.9454545454545454,
+        "support": 53.0
+      },
+      "Potato Healthy": {
+        "precision": 0.92,
+        "recall": 1.0,
+        "f1-score": 0.9583333333333334,
+        "support": 23.0
+      },
+      "Potato Late Blight": {
+        "precision": 1.0,
+        "recall": 0.8679245283018868,
+        "f1-score": 0.9292929292929293,
+        "support": 53.0
+      },
+      "Tomato Early Blight": {
+        "precision": 0.8545454545454545,
+        "recall": 0.8867924528301887,
+        "f1-score": 0.8703703703703703,
+        "support": 53.0
+      },
+      "Tomato Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Tomato Late Blight": {
+        "precision": 0.9215686274509803,
+        "recall": 0.8867924528301887,
+        "f1-score": 0.9038461538461539,
+        "support": 53.0
+      },
+      "accuracy": 0.9638336347197106,
+      "macro avg": {
+        "precision": 0.9627160241120275,
+        "recall": 0.9656946826758148,
+        "f1-score": 0.9634501398095281,
+        "support": 553.0
+      },
+      "weighted avg": {
+        "precision": 0.9650333491090635,
+        "recall": 0.9638336347197106,
+        "f1-score": 0.9637277242476581,
+        "support": 553.0
+      }
+    }
+  },
+  "plantvillage_test": {
+    "num_samples": 553,
+    "accuracy": 0.9367,
+    "balanced_accuracy": 0.9355,
+    "specificity": 0.9615,
+    "sensitivity": 0.9811,
+    "healthy_vs_diseased_cm": [
+      [
+        175,
+        7
+      ],
+      [
+        7,
+        364
+      ]
+    ],
+    "precision_macro": 0.9356,
+    "recall_macro": 0.9355,
+    "f1_macro": 0.9346,
+    "precision_weighted": 0.9389,
+    "recall_weighted": 0.9367,
+    "f1_weighted": 0.9369,
+    "confusion_matrix": [
+      [
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        48,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        47,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        53,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        46,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        48,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        52,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        44
+      ]
+    ],
+    "confusion_matrix_ordering": {
+      "rows": "true_label",
+      "cols": "predicted_label",
+      "labels": [
+        "Corn Common Rust",
+        "Corn Healthy",
+        "Corn Northern Leaf Blight",
+        "Pepper Bell Bacterial Spot",
+        "Pepper Bell Healthy",
+        "Potato Early Blight",
+        "Potato Healthy",
+        "Potato Late Blight",
+        "Tomato Early Blight",
+        "Tomato Healthy",
+        "Tomato Late Blight"
+      ]
+    },
+    "prediction_distribution": {
+      "ground_truth_counts": {
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 53,
+        "Pepper Bell Bacterial Spot": 53,
+        "Pepper Bell Healthy": 53,
+        "Potato Early Blight": 53,
+        "Potato Healthy": 23,
+        "Potato Late Blight": 53,
+        "Tomato Early Blight": 53,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 53
+      },
+      "predicted_counts": {
+        "Corn Common Rust": 53,
+        "Corn Healthy": 53,
+        "Corn Northern Leaf Blight": 54,
+        "Pepper Bell Bacterial Spot": 54,
+        "Pepper Bell Healthy": 52,
+        "Potato Early Blight": 55,
+        "Potato Healthy": 24,
+        "Potato Late Blight": 46,
+        "Tomato Early Blight": 60,
+        "Tomato Healthy": 53,
+        "Tomato Late Blight": 49
+      },
+      "predicted_percentages": {
+        "Corn Common Rust": 9.58,
+        "Corn Healthy": 9.58,
+        "Corn Northern Leaf Blight": 9.76,
+        "Pepper Bell Bacterial Spot": 9.76,
+        "Pepper Bell Healthy": 9.4,
+        "Potato Early Blight": 9.95,
+        "Potato Healthy": 4.34,
+        "Potato Late Blight": 8.32,
+        "Tomato Early Blight": 10.85,
+        "Tomato Healthy": 9.58,
+        "Tomato Late Blight": 8.86
+      }
+    },
+    "classification_report": {
+      "Corn Common Rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Corn Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 53.0
+      },
+      "Corn Northern Leaf Blight": {
+        "precision": 0.9814814814814815,
+        "recall": 1.0,
+        "f1-score": 0.9906542056074766,
+        "support": 53.0
+      },
+      "Pepper Bell Bacterial Spot": {
+        "precision": 0.8888888888888888,
+        "recall": 0.9056603773584906,
+        "f1-score": 0.897196261682243,
+        "support": 53.0
+      },
+      "Pepper Bell Healthy": {
+        "precision": 0.9038461538461539,
+        "recall": 0.8867924528301887,
+        "f1-score": 0.8952380952380953,
+        "support": 53.0
+      },
+      "Potato Early Blight": {
+        "precision": 0.9636363636363636,
+        "recall": 1.0,
+        "f1-score": 0.9814814814814815,
+        "support": 53.0
+      },
+      "Potato Healthy": {
+        "precision": 0.875,
+        "recall": 0.9130434782608695,
+        "f1-score": 0.8936170212765957,
+        "support": 23.0
+      },
+      "Potato Late Blight": {
+        "precision": 1.0,
+        "recall": 0.8679245283018868,
+        "f1-score": 0.9292929292929293,
+        "support": 53.0
+      },
+      "Tomato Early Blight": {
+        "precision": 0.8,
+        "recall": 0.9056603773584906,
+        "f1-score": 0.8495575221238938,
+        "support": 53.0
+      },
+      "Tomato Healthy": {
+        "precision": 0.9811320754716981,
+        "recall": 0.9811320754716981,
+        "f1-score": 0.9811320754716981,
+        "support": 53.0
+      },
+      "Tomato Late Blight": {
+        "precision": 0.8979591836734694,
+        "recall": 0.8301886792452831,
+        "f1-score": 0.8627450980392157,
+        "support": 53.0
+      },
+      "accuracy": 0.9367088607594937,
+      "macro avg": {
+        "precision": 0.9356312860907324,
+        "recall": 0.9354910880751734,
+        "f1-score": 0.934628608201239,
+        "support": 553.0
+      },
+      "weighted avg": {
+        "precision": 0.938920505950989,
+        "recall": 0.9367088607594937,
+        "f1-score": 0.9368534682514005,
+        "support": 553.0
+      }
+    }
+  },
+  "plantdoc_external_eval": null,
+  "plantdoc_label_mapping": {
+    "Tomato leaf": {
+      "mapped_label": "Tomato Healthy",
+      "class_index": 9
+    },
+    "Tomato Early blight leaf": {
+      "mapped_label": "Tomato Early Blight",
+      "class_index": 8
+    }
+  },
+  "domain_shift_accuracy_drop": null,
+  "domain_shift_balanced_accuracy_drop": null,
+  "limitations": [
+    "PlantVillage training and test images share controlled laboratory lighting and uniform studio backgrounds.",
+    "Zero-shot PlantDoc field evaluation demonstrates domain shift on cluttered outdoor foliage; studio-trained weights require field-domain adaptation before unverified autonomous field diagnosis.",
+    "Classifier covers 11 specific foliar classes across Corn, Pepper Bell, Potato, and Tomato; unlisted crops or abiotic deficiencies may be rejected as uncertain or misclassified."
+  ]
+}

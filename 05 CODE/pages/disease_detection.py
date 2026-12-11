@@ -45,8 +45,8 @@ def render_disease_detection_page() -> None:
         file_bytes, filename = render_image_input_panel()
 
         if file_bytes is not None:
-            st.image(file_bytes, caption=f"Preview: {filename}", use_container_width=True)
-            analyze_clicked = st.button("🔍 Run MobileNetV2 Diagnosis", type="primary", use_container_width=True)
+            st.image(file_bytes, caption=f"Preview: {filename}", width="stretch")
+            analyze_clicked = st.button("🔍 Run MobileNetV2 Diagnosis", type="primary", width="stretch")
             if analyze_clicked:
                 with st.spinner("Validating foliar image and running multi-crop MobileNetV2 inference..."):
                     result = predict_leaf_image(file_bytes, filename=filename or "upload.jpg")

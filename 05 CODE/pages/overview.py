@@ -138,11 +138,11 @@ def render_overview_page(
     # Quick Action Strip
     qa1, qa2, qa3 = st.columns([1.2, 1.2, 2.6])
     with qa1:
-        if st.button("🍃 Scan Crop Leaf", type="primary", use_container_width=True):
+        if st.button("🍃 Scan Crop Leaf", type="primary", width="stretch"):
             st.session_state["active_page"] = "AI Disease Detection"
             st.rerun()
     with qa2:
-        if st.button("📍 Change Farm Location", use_container_width=True):
+        if st.button("📍 Change Farm Location", width="stretch"):
             st.session_state["active_page"] = "Weather Intelligence"
             st.rerun()
     with qa3:
@@ -160,7 +160,7 @@ def render_overview_page(
         with ch1:
             st.plotly_chart(
                 plot_seven_day_risk_chart(risk_assessment["days"], title_prefix=f"{clean_crop} ({active_disease}) 7-Day"),
-                use_container_width=True,
+                width="stretch",
             )
         with ch2:
             st.plotly_chart(
@@ -169,7 +169,7 @@ def render_overview_page(
                     opt_range=(prof["t_opt_low"], prof["t_opt_high"]),
                     pathogen_label=prof["pathogen"],
                 ),
-                use_container_width=True,
+                width="stretch",
             )
 
         st.markdown(
@@ -191,7 +191,7 @@ def render_overview_page(
                 for d in risk_assessment["days"]
             ]
         )
-        st.dataframe(df_ov, use_container_width=True, hide_index=True)
+        st.dataframe(df_ov, width="stretch", hide_index=True)
     else:
         render_callout(
             "Weather & Risk Charts Unavailable",

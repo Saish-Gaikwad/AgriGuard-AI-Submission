@@ -1,0 +1,112 @@
+{
+  "evaluated_at": "2026-12-11T13:15:04.079244+00:00",
+  "backend": "torch",
+  "test_window_count": 403,
+  "test_date_range": [
+    "2024-10-19",
+    "2025-12-31"
+  ],
+  "target_metrics": {
+    "temperature_2m_mean": {
+      "unit": "\u00b0C",
+      "horizon_7day_mae": 1.1381,
+      "horizon_7day_rmse": 1.4797,
+      "horizon_7day_r2": 0.763,
+      "day1_mae": 0.987,
+      "day1_rmse": 1.2876,
+      "persistence_baseline_mae": 1.0436,
+      "persistence_baseline_rmse": 1.4644,
+      "mae_improvement_vs_persistence": -0.0945
+    },
+    "relative_humidity_2m_mean": {
+      "unit": "%",
+      "horizon_7day_mae": 7.4615,
+      "horizon_7day_rmse": 10.0269,
+      "horizon_7day_r2": 0.8116,
+      "day1_mae": 6.3243,
+      "day1_rmse": 8.5858,
+      "persistence_baseline_mae": 6.5966,
+      "persistence_baseline_rmse": 9.5357,
+      "mae_improvement_vs_persistence": -0.8649
+    },
+    "precipitation_sum": {
+      "unit": "mm/day",
+      "horizon_7day_mae": 2.7206,
+      "horizon_7day_rmse": 6.3812,
+      "horizon_7day_r2": 0.1949,
+      "day1_mae": 2.5549,
+      "day1_rmse": 6.34,
+      "persistence_baseline_mae": 3.2454,
+      "persistence_baseline_rmse": 8.7526,
+      "mae_improvement_vs_persistence": 0.5248
+    }
+  },
+  "training_history": {
+    "loss": [
+      0.237439,
+      0.130321,
+      0.117867,
+      0.114141,
+      0.11053,
+      0.107751,
+      0.10599,
+      0.105253,
+      0.103284,
+      0.101919,
+      0.101043
+    ],
+    "mae": [
+      0.531266,
+      0.36308,
+      0.338606,
+      0.330386,
+      0.322318,
+      0.316002,
+      0.312775,
+      0.310548,
+      0.306823,
+      0.303989,
+      0.302475
+    ],
+    "val_loss": [
+      0.140516,
+      0.114667,
+      0.113452,
+      0.114112,
+      0.11453,
+      0.111567,
+      0.113385,
+      0.114888,
+      0.113159,
+      0.11552,
+      0.112497
+    ],
+    "val_mae": [
+      0.383238,
+      0.337038,
+      0.330006,
+      0.331924,
+      0.329982,
+      0.322234,
+      0.326954,
+      0.330793,
+      0.325882,
+      0.329669,
+      0.324327
+    ],
+    "learning_rate": [
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.0005,
+      0.0005,
+      0.0005,
+      0.00025,
+      0.00025,
+      0.000125
+    ]
+  },
+  "epochs_trained": 11
+}

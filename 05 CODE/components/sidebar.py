@@ -56,7 +56,7 @@ def render_sidebar(
         current_page = st.session_state["active_page"]
         for page_name, icon in NAV_ITEMS:
             btn_type = "primary" if current_page == page_name else "secondary"
-            if st.button(f"{icon}  {page_name}", key=f"nav_{page_name}", type=btn_type, use_container_width=True):
+            if st.button(f"{icon}  {page_name}", key=f"nav_{page_name}", type=btn_type, width="stretch"):
                 st.session_state["active_page"] = page_name
                 st.rerun()
 
@@ -97,7 +97,7 @@ def render_sidebar(
             unsafe_allow_html=True,
         )
 
-        if st.button("🔄 Refresh Live APIs", use_container_width=True):
+        if st.button("🔄 Refresh Live APIs", width="stretch"):
             st.session_state["force_api_refresh"] = True
             st.rerun()
 

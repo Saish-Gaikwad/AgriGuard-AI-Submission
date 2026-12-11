@@ -1,7 +1,7 @@
 {
   "model_name": "AgriGuard Climate LSTM",
   "architecture": "LSTM(64) -> Dropout(0.20) -> LSTM(32) -> Dense(32) -> Reshape(7x3)",
-  "keras_version": "3.15.1",
+  "keras_version": "3.16.0",
   "keras_backend": "torch",
   "sequence_length_days": 30,
   "forecast_horizon_days": 7,
@@ -47,5 +47,5 @@
       "2025-12-31"
     ]
   },
-  "trained_at": "2026-12-05T06:04:53.472886+00:00"
+  "trained_at": "2026-12-11T13:15:04.078717+00:00"
 }

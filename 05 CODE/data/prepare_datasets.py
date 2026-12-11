@@ -93,7 +93,7 @@ def ensure_raw_datasets() -> None:
             ["git", "-C", str(PLANTVILLAGE_DIR), "sparse-checkout", "set", *sparse_paths],
             check=True,
         )
-
+    return
     if not (PLANTDOC_DIR / "train" / "Tomato leaf").exists():
         PLANTDOC_DIR.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(

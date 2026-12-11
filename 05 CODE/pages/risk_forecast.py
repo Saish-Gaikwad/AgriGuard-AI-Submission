@@ -138,10 +138,10 @@ def render_risk_forecast_page(
     with g1:
         st.plotly_chart(
             plot_seven_day_risk_chart(days, title_prefix=f"{chosen_crop} ({chosen_disease}) 7-Day"),
-            use_container_width=True,
+            width="stretch",
         )
     with g2:
-        st.plotly_chart(plot_risk_factor_contributions(days), use_container_width=True)
+        st.plotly_chart(plot_risk_factor_contributions(days), width="stretch")
 
     st.markdown('<div class="ag-section-title">Daily Score Explanations &amp; Driver Changes</div>', unsafe_allow_html=True)
     df_risk = pd.DataFrame(
@@ -158,7 +158,7 @@ def render_risk_forecast_page(
             for d in days
         ]
     )
-    st.dataframe(df_risk, use_container_width=True, hide_index=True)
+    st.dataframe(df_risk, width="stretch", hide_index=True)
 
     with st.expander(f"View {chosen_crop} ({chosen_disease}) Formula & Pathogen Thresholds"):
         st.markdown(
@@ -257,4 +257,4 @@ def render_risk_forecast_page(
             badge_class=delta_cls,
         )
 
-    st.plotly_chart(plot_what_if_comparison(base_res, hyp_res), use_container_width=True)
+    st.plotly_chart(plot_what_if_comparison(base_res, hyp_res), width="stretch")
